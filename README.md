@@ -1,4 +1,5 @@
 # journey_started
 This is my first git repo
 <br>
-AUTHOR -  NAMITA~
+author -  NAMITA (journey started)
+
